@@ -1,4 +1,4 @@
-// socketpair：一次得到两个相连的端点，父子进程可以双向通信。
+// socketpair：一次得到两个相连的端点，父子进程可以双向通信。匿名管道的升级版本
 #include <cstdio>
 #include <unistd.h>
 #include <sys/socket.h>

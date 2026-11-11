@@ -1,3 +1,4 @@
+// 有名管道
 // 两个终端：./demo read，然后 ./demo write。
 #include <cstdio>
 #include <cstring>
