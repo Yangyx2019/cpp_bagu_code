@@ -5,6 +5,17 @@
 /**
  * 
  * 
+ *  如何让coredump文件生成在指定路径？
+ *  答：cat /etc/sysctl.conf | grep kernel.core
+ *     kernel.core_pattern = /tmp/core-%e-%p-%t
+ *  如何修改coredump文件的生成路径？
+ *  答：sudo vim /etc/sysctl.conf
+ *     修改 kernel.core_pattern的值
+ *     sudo sysctl -p # 让sysctl的改动生效
+ * 
+ *  gdb如何调试coredump文件？
+ *  答： gdb 可执行文件路径 coredump文件路径
+ * 
     # 1. 开启当前终端的 core dump 文件生成权限（默认通常是 0，不生成）
     ulimit -c unlimited
 
